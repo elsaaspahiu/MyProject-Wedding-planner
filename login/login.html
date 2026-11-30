@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>MAISON RUBY</title>
+    <title>Log In-RUBY</title>
     <link rel="stylesheet" href="">
 </head>
 <body>
@@ -16,3 +16,28 @@
             </div>
         </nav>
     </header>
+    
+    <main>
+        <div>
+            <h1>Welcome back</h1>
+            <p>Sign in to your Maison Ruby account to continue exploring our collections.</p>
+        </div>
+        <form action="#" method="post">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="Enter your email" required>
+            
+            <label for="password">Password</label>
+            <div>
+                <input id="password" name="password" type="password" placeholder="Enter your password" required>
+                <button type="button" data-password-toggle="password" aria-label="Show password">Show</button>
+            </div>
+
+            <div>
+                <label><input type="checkbox" name="remember"> Remember me</label>
+                <a href="">Forgot password?</a>
+            </div>
+
+            <button type="submit">LOG IN</button>
+            <p>Don't have an account? <a href="">Register</a></p>
+        </form>
+    </main>

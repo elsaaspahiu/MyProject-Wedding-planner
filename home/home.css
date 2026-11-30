@@ -6,6 +6,7 @@ body{
 
 html{
     scroll-behavior: smooth;
+    scrollbar-gutter: stable;
 }
 
 .header{
@@ -32,16 +33,11 @@ nav span{
 
 nav a{
     margin: 0 15px;
-    color: rgba(255, 255, 255, 0.95);
+    color: white;
     font-size: 15px;
     letter-spacing: 0.6px;
     text-decoration: none;
     text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7);
-}
-
-nav a:hover{
-    color: white;
-    text-decoration: underline;
 }
 
 .background{
@@ -210,6 +206,8 @@ nav a:hover{
 .site-footer{
     background-color: rgba(128, 128, 128, 0.039);
     padding: 50px 70px 30px;
+    color: rgba(0, 0, 0, 0.82);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
 .footer-g{

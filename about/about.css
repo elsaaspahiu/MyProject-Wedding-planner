@@ -1,0 +1,331 @@
+html{
+    scrollbar-gutter: stable;
+}
+
+body{
+    background-color: #faf8f5;
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgba(0, 0, 0, 0.82);
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: transparent;
+}
+
+nav a{
+    text-decoration: none;
+    margin: 0 15px;
+    color: rgba(0, 0, 0, 0.82);
+    font-size: 15px;
+    letter-spacing: 0.6px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-shadow: none;
+}
+
+nav span{
+    color: rgba(0, 0, 0, 0.82);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: x-large;
+    letter-spacing: 1px;
+}
+
+.page-heading {
+    text-align: center;
+    padding: 80px 20px 60px;
+}
+
+.page-heading h1 {
+    font-size: 40px;
+    font-weight: 400;
+    margin: 0 0 15px;
+}
+
+.page-heading p {
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.6);
+}
+
+.about-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    padding: 20px 70px;
+}
+
+.about-section img {
+    width: 45%;
+    max-width: 480px;
+    height: 550px;
+    object-fit: cover;
+    border-top-left-radius: 240px;
+    border-top-right-radius: 240px;
+}
+
+.about-text {
+    flex: 1;
+    max-width: 500px;
+}
+
+.about-text h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 35px;
+    font-style: italic;
+    font-weight: normal;
+}
+
+.about-text p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: rgba(0, 0, 0, 0.65);
+}
+
+.values-section {
+    padding: 100px 70px 30px;
+    text-align: center;
+}
+
+.values-section h2 {
+    font-size: 27px;
+    font-weight: normal;
+    margin-bottom: 40px;
+}
+
+.values {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.value-card {
+    flex: 1 1 220px;
+    max-width: 300px;
+    padding: 30px;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+.value-card h3 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 25px;
+    font-weight: normal;
+    font-style: italic;
+}
+
+.value-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: rgba(0, 0, 0, 0.6);
+}
+
+.contact-section {
+    text-align: center;
+    padding: 70px 20px;
+    margin-top: 70px;
+    background-color: rgba(128, 128, 128, 0.06);
+}
+
+.contact-section h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 30px;
+    font-weight: normal;
+    font-style: italic;
+}
+
+.contact-section p {
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.main-button {
+    display: inline-block;
+    padding: 14px 30px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: white;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    letter-spacing: 1px;
+    color: black;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.main-button:hover {
+    background-color: rgba(0, 0, 0, 0.06);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.a3 {
+    text-decoration: none;
+    color: black;
+}
+
+.a3:hover {
+    text-decoration: underline;
+}
+
+.site-footer{
+    background-color: rgba(128, 128, 128, 0.039);
+    padding: 50px 70px 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.footer-grid{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px 100px;
+}
+
+.footer-col{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 14px;
+}
+
+.footer-title{
+    margin-bottom: 4px;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+
+.footer-copy{
+    margin: 40px 0 0;
+    font-size: 17px;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+
+    nav {
+        padding: 16px 20px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav span {
+        width: 100%;
+        text-align: center;
+    }
+
+    nav div {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .page-heading h1 {
+        font-size: 32px;
+    }
+
+    .about-section {
+        flex-direction: column;
+        gap: 30px;
+        padding: 20px;
+    }
+
+    .about-section img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 5;
+    }
+
+    .about-text {
+        text-align: center;
+    }
+
+    .values-section {
+        padding: 60px 20px 20px;
+    }
+
+    .site-footer{
+        padding: 40px 20px 24px;
+    }
+
+    .footer-grid{
+        gap: 28px 48px;
+    }
+
+    .footer-copy{
+        font-size: 14px;
+        line-height: 1.6;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero {
+        min-height: 560px;
+    }
+
+    .text1 {
+        font-size: 30px;
+    }
+
+    .slide img {
+        height: 260px;
+    }
+}
+
+
+.a3, .a3:link, .a3:visited{
+    color:black;
+    text-decoration: none;
+}
+
+.a3:hover{
+    color: rgba(0, 0, 0, 0.505);
+    text-decoration: underline;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+.site-footer{
+    background-color: rgba(128, 128, 128, 0.039);
+    padding: 50px 70px 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.footer-grid{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px 100px;
+}
+
+.footer-col{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 14px;
+}
+
+.footer-title{
+    margin-bottom: 4px;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+
+.footer-copy{
+    margin: 40px 0 0;
+    font-size: 17px;
+    text-align: center;
+}
+
+
+
+

@@ -33,3 +33,137 @@ nav span{
     font-size: x-large;
     letter-spacing: 1px;
 }
+
+.login{
+    max-width: 460px;
+    margin: 90px auto 120px;
+    padding: 0 20px;
+}
+
+.login-heading{
+    margin-bottom: 36px;
+}
+
+.login-heading h1{
+    margin: 0 0 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 40px;
+    font-weight: 500;
+}
+
+.login-heading p{
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.6;
+    color: rgba(0, 0, 0, 0.708);
+}
+
+.login-form{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.login-form label{
+    font-size: 12px;
+    letter-spacing: 0.3px;
+}
+
+.login-form input{
+    box-sizing: border-box;
+    width: 100%;
+    padding: 16px 14px;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+    border-radius: 2px;
+    background: transparent;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px;
+}
+
+.login-form input:focus{
+    outline: 1px solid rgba(0, 0, 0, 0.55);
+}
+
+.password-field{
+    position: relative;
+}
+
+.login-form .password-field input{
+    padding-right: 74px;
+}
+
+    .login-form .password-toggle{
+    position: absolute;
+    top: 50%;
+    right: 14px;
+    margin-top: -13px;
+    padding: 6px 2px;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.3px;
+    color: rgba(0, 0, 0, 0.708);
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.login-form .password-toggle:hover{
+    color: rgba(0, 0, 0, 0.95);
+    background: transparent;
+}
+
+.login-options{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-size: 12px;
+}
+
+.login-options label{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+}
+
+.login-options input[type="checkbox"]{
+    width: 14px;
+    height: 14px;
+    margin: 0;
+    padding: 0;
+    flex: 0 0 auto;
+    accent-color: #000;
+    cursor: pointer;
+}
+
+.login-options a,
+.login-note a{
+    color: rgba(0, 0, 0, 0.708);
+    text-decoration: underline;
+}
+
+.login-form button{
+    margin-top: 10px;
+    padding: 14px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background: white;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    
+}
+
+.login-form button:hover{
+    background: rgba(0, 0, 0, 0.06);
+}
+
+.login-note{
+    margin: 0;
+    font-size: 12px;
+    text-align: center;
+}

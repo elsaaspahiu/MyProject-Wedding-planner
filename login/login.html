@@ -17,28 +17,28 @@
         </nav>
     </header>
     
-    <main>
-        <div>
+    <main class="login">
+        <div class="login-heading">
             <h1>Welcome back</h1>
             <p>Sign in to your Maison Ruby account to continue exploring our collections.</p>
         </div>
-        <form action="#" method="post">
+        <form class="login-form" action="#" method="post">
             <label for="email">Email address</label>
             <input id="email" name="email" type="email" placeholder="Enter your email" required>
             
             <label for="password">Password</label>
-            <div>
+            <div class="password-field">
                 <input id="password" name="password" type="password" placeholder="Enter your password" required>
-                <button type="button" data-password-toggle="password" aria-label="Show password">Show</button>
+                <button class="password-toggle" type="button" data-password-toggle="password" aria-label="Show password" aria-pressed="false">Show</button>
             </div>
 
-            <div>
+            <div class="login-options">
                 <label><input type="checkbox" name="remember"> Remember me</label>
                 <a href="">Forgot password?</a>
             </div>
 
             <button type="submit">LOG IN</button>
-            <p>Don't have an account? <a href="">Register</a></p>
+            <p class="login-note">Don't have an account? <a href="">Register</a></p>
         </form>
     </main>
     

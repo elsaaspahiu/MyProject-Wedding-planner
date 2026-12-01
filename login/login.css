@@ -209,3 +209,50 @@ nav span{
     font-size: 17px;
     text-align: center;
 }
+
+
+@media (max-width: 900px) {
+    nav{
+        padding: 16px 20px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav span{
+        width: 100%;
+        text-align: center;
+    }
+
+    nav div{
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    nav a{
+        margin: 0 8px;
+    }
+
+    .login{
+        margin: 60px auto 80px;
+    }
+
+    .login-heading h1{
+        font-size: 32px;
+    }
+
+    .site-footer{
+        padding: 40px 20px 24px;
+    }
+
+    .footer-grid{
+        gap: 28px 48px;
+    }
+
+    .footer-copy{
+        font-size: 14px;
+        line-height: 1.6;
+    }
+}

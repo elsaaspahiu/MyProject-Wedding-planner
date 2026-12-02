@@ -33,4 +33,32 @@
             <input id="register-email" name="email" type="email" placeholder="Enter your email" required>
 
             <label for="phone">Phone number</label>
-            <input id="phone" name="phone" type="tel" placeholder="+383 000 000" required>
+            <input id="phone" name="phone" type="tel" placeholder="Enter your phone number" required>
+
+             <label for="register-password">Password</label>
+            <div>
+                <input id="register-password" name="password" type="password" placeholder="Enter your password" minlength="8" required>
+                <button type="button">Show</button>
+            </div>
+
+            <label for="confirm-password">Confirm password</label>
+            <div>
+                <input id="confirm-password" name="confirmPassword" type="password" placeholder="Re-enter your password" minlength="8" required>
+                <button type="button">Show</button>
+            </div>
+
+            <fieldset>
+                <legend>Gender</legend>
+                <label><input type="radio" name="gender" value="female" required> Female</label>
+                <label><input type="radio" name="gender" value="male"> Male</label>
+            </fieldset>
+
+            <div>
+                <label><input type="checkbox" name="newsletter"> Send me news and offers</label>
+                <label><input type="checkbox" name="terms" required> I agree to the Terms & Conditions</label>
+            </div>
+
+            <button type="submit">CREATE ACCOUNT</button>
+            <p>Already have an account? <a href="http://127.0.0.1:5500/login/login.html">Log in</a></p>
+        </form>
+    </main>

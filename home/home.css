@@ -90,6 +90,8 @@ nav a{
 .service-card{
     flex: 0 1 395px;
     max-width: 395px;
+    text-decoration: none;
+    
 }
 
 .service-card img{

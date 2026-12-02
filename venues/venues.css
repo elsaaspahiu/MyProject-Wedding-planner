@@ -136,3 +136,175 @@ nav span{
 .venue-card a:hover {
     color: gray;
 }
+.contact-section {
+    text-align: center;
+    padding: 70px 20px;
+    margin-top: 70px;
+    background-color: rgba(128, 128, 128, 0.06);
+}
+
+.contact-section h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 30px;
+    font-weight: normal;
+    font-style: italic;
+}
+
+.contact-section p {
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.main-button {
+    display: inline-block;
+    padding: 14px 30px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: white;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    letter-spacing: 1px;
+    color: black;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.main-button:hover {
+    background-color: rgba(0, 0, 0, 0.06);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.a3 {
+    text-decoration: none;
+    color: black;
+}
+
+.a3:hover {
+    text-decoration: underline;
+}
+
+.site-footer {
+    background-color: rgba(128, 128, 128, 0.039);
+    padding: 50px 70px 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.footer-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px 100px;
+}
+
+.footer-col {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 14px;
+}
+
+.footer-title {
+    margin-bottom: 4px;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+
+.footer-copy {
+    margin: 40px 0 0;
+    font-size: 17px;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+
+    nav {
+        padding: 16px 20px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav span {
+        width: 100%;
+        text-align: center;
+    }
+
+    nav div {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .page-heading h1 {
+        font-size: 32px;
+    }
+
+    .venues-section {
+        padding: 0 20px;
+    }
+
+    .venues {
+        gap: 35px 20px;
+    }
+
+    .venue-card {
+        flex: 1 1 280px;
+    }
+
+    .venue-card img {
+        height: 300px;
+    }
+
+    .site-footer {
+        padding: 40px 20px 24px;
+    }
+
+    .footer-grid {
+        gap: 28px 48px;
+    }
+
+    .footer-copy {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .page-heading {
+        padding: 50px 20px 35px;
+    }
+
+    .page-heading h1 {
+        font-size: 26px;
+    }
+
+    .venue-filters {
+        gap: 10px;
+    }
+
+    .filter-btn {
+        padding: 10px 15px;
+        font-size: 12px;
+    }
+
+    .venue-card {
+        flex: 1 1 100%;
+        max-width: 400px;
+    }
+
+    .venue-card h2 {
+        font-size: 22px;
+    }
+
+    .contact-section h2 {
+        font-size: 24px;
+    }
+}

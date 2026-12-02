@@ -29,3 +29,71 @@ nav span{
     font-size: x-large;
     letter-spacing: 1px;
 }
+
+.login{
+    max-width: 460px;
+    margin: 90px auto 120px;
+    padding: 0 20px;
+}
+
+.login-heading{
+    margin-bottom: 36px;
+}
+
+.login-heading h1{
+    margin: 0 0 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 40px;
+    font-weight: 500;
+}
+
+.login-heading p{
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.6;
+    color: rgba(0, 0, 0, 0.708);
+}
+
+.login-form{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.login-form label{
+    font-size: 12px;
+    letter-spacing: 0.3px;
+}
+
+
+.login-form input,
+.login-form select{
+    box-sizing: border-box;
+    width: 100%;
+    padding: 16px 14px;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+    border-radius: 2px;
+    background: transparent;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px;
+}
+
+.login-form input[type="checkbox"],
+.login-form input[type="radio"]{
+    width: auto;
+    margin: 0;
+    accent-color: rgba(0, 0, 0, 0.82);
+    cursor: pointer;
+}
+
+.login-form input:focus{
+    outline: 1px solid rgba(0, 0, 0, 0.55);
+}
+
+.password-field{
+    position: relative;
+}
+
+.login-form .password-field input{
+    padding-right: 74px;
+}

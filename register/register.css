@@ -97,3 +97,88 @@ nav span{
 .login-form .password-field input{
     padding-right: 74px;
 }
+
+.login-form .password-toggle{
+    position: absolute;
+    top: 50%;
+    right: 14px;
+    transform: translateY(-50%);
+    margin: 0;
+    padding: 6px 2px;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.3px;
+    color: rgba(0, 0, 0, 0.708);
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.login-form .password-toggle:hover{
+    color: rgba(0, 0, 0, 0.95);
+    background: transparent;
+}
+
+.form-group{
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+
+.form-group legend{
+    padding: 0;
+    font-size: 12px;
+    letter-spacing: 0.3px;
+}
+
+.form-group label{
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-right: 18px;
+}
+
+.login-options{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-size: 12px;
+}
+
+.login-options label{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.login-options a,
+.login-note a{
+    color: rgba(0, 0, 0, 0.708);
+    text-decoration: underline;
+}
+
+.login-form button{
+    margin-top: 10px;
+    padding: 14px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+.login-form button:hover{
+    background: rgba(0, 0, 0, 0.06);
+}
+
+.login-note{
+    margin: 0;
+    font-size: 12px;
+    text-align: center;
+}

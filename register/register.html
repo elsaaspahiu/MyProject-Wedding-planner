@@ -38,28 +38,28 @@
              <label for="register-password">Password</label>
             <div class="password-field">
                 <input id="register-password" name="password" type="password" placeholder="Enter your password" minlength="8" required>
-                <button type="button">Show</button>
+                <button class="password-toggle" type="button">Show</button>
             </div>
 
             <label for="confirm-password">Confirm password</label>
-            <div>
+            <div class="password-field">
                 <input id="confirm-password" name="confirmPassword" type="password" placeholder="Re-enter your password" minlength="8" required>
-                <button type="button">Show</button>
+                <button class="password-toggle" type="button">Show</button>
             </div>
 
-            <fieldset>
+            <fieldset class="form-group">
                 <legend>Gender</legend>
                 <label><input type="radio" name="gender" value="female" required> Female</label>
                 <label><input type="radio" name="gender" value="male"> Male</label>
             </fieldset>
 
-            <div>
+            <div class="login-options">
                 <label><input type="checkbox" name="newsletter"> Send me news and offers</label>
                 <label><input type="checkbox" name="terms" required> I agree to the Terms & Conditions</label>
             </div>
 
             <button type="submit">CREATE ACCOUNT</button>
-            <p>Already have an account? <a href="http://127.0.0.1:5500/login/login.html">Log in</a></p>
+            <p class="login-note">Already have an account? <a href="http://127.0.0.1:5500/login/login.html">Log in</a></p>
         </form>
     </main>
 
@@ -73,7 +73,7 @@
             </div>
             <div class="footer-c">
                 <span class="footer-title">OUR SERVICES</span>
-                <a class="a3" href="#i">Venues</a>
+                <a class="a3" href="http://127.0.0.1:5500/venues/venues.html">Venues</a>
                 <a class="a3" href="#i">Photography</a>
                 <a class="a3" href="#i">Catering</a>
             </div>

@@ -299,6 +299,10 @@ html {
         flex: 1 1 100%;
         max-width: 400px;
     }
+    
+    .venue-card img {
+    height: 250px;
+     }  
 
     .venue-card h2 {
         font-size: 22px;

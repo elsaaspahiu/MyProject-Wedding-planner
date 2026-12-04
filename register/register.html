@@ -38,13 +38,13 @@
              <label for="register-password">Password</label>
             <div class="password-field">
                 <input id="register-password" name="password" type="password" placeholder="Enter your password" minlength="8" required>
-                <button class="password-toggle" type="button">Show</button>
+                <button class="password-toggle" data-password-toggle="register-password" aria-label="Show password" aria-pressed="false" type="button">Show</button>
             </div>
 
             <label for="confirm-password">Confirm password</label>
             <div class="password-field">
                 <input id="confirm-password" name="confirmPassword" type="password" placeholder="Re-enter your password" minlength="8" required>
-                <button class="password-toggle" type="button">Show</button>
+                <button class="password-toggle" type="button" data-password-toggle="confirm-password" aria-label="Show password" aria-pressed="false">Show</button>
             </div>
 
             <fieldset class="form-group">
@@ -80,5 +80,6 @@
         </div>
         <p class="footer-copy">&copy;2026 Maison Ruby. All rights reserved. Terms & Conditions | Privacy Policy</p>
     </footer>
+    <script src="../password/password.js"></script>
 </body>
 </html>

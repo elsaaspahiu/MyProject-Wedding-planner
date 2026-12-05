@@ -92,6 +92,7 @@ nav a{
     max-width: 395px;
     text-decoration: none;
     
+    
 }
 
 .service-card img{
@@ -105,14 +106,17 @@ nav a{
 
 .service-item{
     margin-top: 16px;
-    font-size: 18px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 25px;
     font-style: italic;
+    font-weight: normal;
     color: rgba(0, 0, 0, 0.81);
 }
 
 .service-text{
     display: block;
     margin-top: 8px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-size: 13px;
     font-style: normal;
     color: rgba(0, 0, 0, 0.5);
@@ -128,8 +132,10 @@ nav a{
 
 .story-heading h1{
     margin: 0 0 8px;
+    font-family: Georgia, 'Times New Roman', serif;
     font-size: 27px;
     font-weight: normal;
+    font-style: italic;
 }
 
 .story-heading p{
@@ -201,7 +207,7 @@ nav a{
 }
 
 .a3:hover{
-    color: rgba(0, 0, 0, 0.505);
+    
     text-decoration: underline;
 }
 

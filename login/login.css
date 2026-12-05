@@ -151,7 +151,7 @@ nav span{
     border: 1px solid black;
     border-radius: 20px;
     background: white;
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-family:Georgia, 'Times New Roman', Times, serif;
     font-size: 16px;
     letter-spacing: 1px;
     cursor: pointer;
@@ -174,7 +174,6 @@ nav span{
 }
 
 .a3:hover{
-    color: rgba(0, 0, 0, 0.505);
     text-decoration: underline;
 }
 

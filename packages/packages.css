@@ -1,0 +1,119 @@
+html {
+    scrollbar-gutter: stable;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #faf8f5;
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgba(0, 0, 0, 0.82);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+nav a {
+    text-decoration: none;
+    margin: 0 15px;
+    color: rgba(0, 0, 0, 0.82);
+    font-size: 15px;
+    letter-spacing: 0.6px;
+}
+
+nav span {
+    font-size: x-large;
+    letter-spacing: 1px;
+}
+
+.page-heading {
+    text-align: center;
+    padding: 80px 20px 60px;
+}
+
+.page-heading h1 {
+    font-size: 40px;
+    font-weight: 400;
+    margin: 0 0 15px;
+}
+
+.page-heading p {
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.6);
+}
+
+.packages-section {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 20px 40px 60px;
+}
+
+.package-card {
+    flex: 1 1 250px;
+    max-width: 300px;
+    background-color: #f2ebe3;
+    border: 1px solid #d8cbbd;
+    border-radius: 150px 150px 20px 20px;
+    padding: 70px 30px 40px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.package-card h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 32px;
+    font-style: italic;
+    font-weight: normal;
+    margin: 0 0 20px;
+}
+
+.package-card .price {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    color: #806b58;
+    margin: 10px 0 20px;
+}
+
+.package-card p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.package-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 30px;
+}
+
+.package-card li {
+    font-size: 13px;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.package-card a {
+    display: inline-block;
+    margin-top: auto;
+    padding: 12px 25px;
+    border: 1px solid #806b58;
+    border-radius: 20px;
+    text-decoration: none;
+    color: #806b58;
+    font-size: 13px;
+    background-color: transparent;
+    transition: background-color 0.2s ease;
+}
+
+.package-card a:hover {
+    background-color: #806b58;
+    color: white;
+}
+

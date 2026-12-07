@@ -255,6 +255,7 @@ nav span {
         flex: 1 1 100%;
         max-width: 300px;
         padding: 60px 20px 30px;
+        box-sizing: border-box;
     }
 
     .package-card h2 {

@@ -244,7 +244,7 @@ nav span {
 @media (max-width: 600px) {
 
     .page-heading {
-        padding: 50px 20px 35px;
+        padding: 30px 20px 20px;
     }
 
     .page-heading h1 {
@@ -260,14 +260,20 @@ nav span {
 
     .package-card h2 {
         font-size: 28px;
+        margin-bottom: 10px;
     }
 
     .package-card .price {
         font-size: 26px;
+        margin: 5px 0 10px;
     }
 
     .contact-section h2 {
         font-size: 24px;
+    }
+
+     .contact-section {
+    padding: 40px 20px;
     }
     }
      .featured {

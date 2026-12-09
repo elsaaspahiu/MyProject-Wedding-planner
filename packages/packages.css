@@ -269,4 +269,16 @@ nav span {
     .contact-section h2 {
         font-size: 24px;
     }
+    }
+     .featured {
+    background-color: #e5d5c3;
+    border: 2px solid #a38b72;
 }
+
+.popular-label {
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #806b58;
+    margin-bottom: 15px;
+}
+

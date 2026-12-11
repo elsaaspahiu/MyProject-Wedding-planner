@@ -76,6 +76,10 @@ nav span{
 .filter-btn:hover {
     background-color: rgba(0, 0, 0, 0.08);
 }
+.filter-btn:focus-visible {
+    outline: 2px solid #806b58;
+    outline-offset: 3px;
+}
 
 .filter-btn.active {
     background-color: rgba(0, 0, 0, 0.82);

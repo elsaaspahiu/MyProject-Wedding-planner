@@ -171,6 +171,7 @@ nav span{
     color: black;
     text-decoration: none;
     transition: background 0.2s ease;
+    margin: 5px;
 }
 
 .main-button:hover {

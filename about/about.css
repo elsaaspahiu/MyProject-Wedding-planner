@@ -27,6 +27,11 @@ nav a{
     text-shadow: none;
 }
 
+nav .current-page {
+    border-bottom: 1px solid #806b58;
+    padding-bottom: 5px;
+}
+
 nav span{
     color: rgba(0, 0, 0, 0.82);
     font-family: Verdana, Geneva, Tahoma, sans-serif;

@@ -22,7 +22,7 @@
             <h1>Create your account</h1>
             <p>Join Maison Ruby to save your favourite pieces and follow our newest collections.</p>
         </div>
-        <form class="login-form" action="#" method="post">
+        <form class="login-form" action="#" method="post" novalidate>
             <label for="name">Name</label>
             <input id="name" name="name" type="text" placeholder="Enter your name" required>
 
@@ -31,6 +31,7 @@
 
             <label for="register-email">Email address</label>
             <input id="register-email" name="email" type="email" placeholder="Enter your email" required>
+            <span class="error-message" id="register-email-error"></span>
 
             <label for="phone">Phone number</label>
             <input id="phone" name="phone" type="tel" placeholder="Enter your phone number" required>
@@ -40,12 +41,14 @@
                 <input id="register-password" name="password" type="password" placeholder="Enter your password" minlength="8" required>
                 <button class="password-toggle" data-password-toggle="register-password" aria-label="Show password" aria-pressed="false" type="button">Show</button>
             </div>
+            <span class="error-message" id="register-password-error"></span>
 
             <label for="confirm-password">Confirm password</label>
             <div class="password-field">
                 <input id="confirm-password" name="confirmPassword" type="password" placeholder="Re-enter your password" minlength="8" required>
                 <button class="password-toggle" type="button" data-password-toggle="confirm-password" aria-label="Show password" aria-pressed="false">Show</button>
             </div>
+            <span class="error-message" id="confirm-password-error"></span>
 
             <fieldset class="form-group">
                 <legend>Gender</legend>
@@ -82,5 +85,6 @@
         <p class="footer-copy">&copy;2026 Maison Ruby. All rights reserved. Terms & Conditions | Privacy Policy</p>
     </footer>
     <script src="../password/password.js"></script>
+    <script src="register.js"></script>
 </body>
 </html>

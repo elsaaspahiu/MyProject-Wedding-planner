@@ -22,15 +22,17 @@
             <h1>Welcome back</h1>
             <p>Sign in to your Maison Ruby account to continue exploring our collections.</p>
         </div>
-        <form class="login-form" action="#" method="post">
+        <form class="login-form" action="#" method="post" novalidate>
             <label for="email">Email address</label>
             <input id="email" name="email" type="email" placeholder="Enter your email" required>
+            <span class="error-message" id="email-error"></span>
             
             <label for="password">Password</label>
             <div class="password-field">
                 <input id="password" name="password" type="password" placeholder="Enter your password" required>
                 <button class="password-toggle" type="button" data-password-toggle="password" aria-label="Show password" aria-pressed="false">Show</button>
             </div>
+            <span class="error-message" id="password-error"></span>
 
             <div class="login-options">
                 <label><input type="checkbox" name="remember"> Remember me</label>
@@ -39,6 +41,7 @@
 
             <button type="submit">LOG IN</button>
             <p class="login-note">Don't have an account? <a href="http://127.0.0.1:5500/register/register.html">Register</a></p>
+            <p id="sukses" class="success-message"></p>
         </form>
     </main>
     
@@ -61,5 +64,6 @@
         <p class="footer-copy">&copy;2026 Maison Ruby. All rights reserved. Terms & Conditions | Privacy Policy</p>
     </footer>
     <script src="../password/password.js"></script>
+    <script src="login.js"></script>
 </body>
 </html>
